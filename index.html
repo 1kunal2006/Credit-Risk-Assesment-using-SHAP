@@ -47,8 +47,8 @@
       <div class="row">
         <label for="person_income">Annual income</label>
         <div class="field">
-          <span class="unit unit--prefix">₹</span>
-          <input type="number" id="person_income" name="person_income" min="0" step="1000" value="600000" required />
+          <span class="unit unit--prefix">$</span>
+          <input type="number" id="person_income" name="person_income" min="0" step="1000" value="60000" required />
         </div>
       </div>
 
@@ -109,7 +109,7 @@
         <label for="loan_amnt">Loan amount</label>
         <div class="field">
           <span class="unit unit--prefix">₹</span>
-          <input type="number" id="loan_amnt" name="loan_amnt" min="0" step="500" value="100000" required />
+          <input type="number" id="loan_amnt" name="loan_amnt" min="0" step="500" value="10000" required />
         </div>
       </div>
 
@@ -128,7 +128,7 @@
           <span class="unit">ratio</span>
         </div>
       </div>
-      <p class="hint" id="percentHint">Calculated from income and loan amount — edit if you need to override it.</p>
+      <p class="hint" id="percentHint">Calculated from annual income and requested amount. Values are entered in USD.</p>
     </fieldset>
 
     <fieldset class="ledger__section">
