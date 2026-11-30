@@ -74,4 +74,4 @@ def predict(data: LoanApplication):
 
 # Keep API routes above this mount so they are not shadowed by the website.
 # The HTML, CSS, and JavaScript files currently live beside this file.
-app.mount("/", StaticFiles(directory=str(BASE_DIR), html=True), name="static")
+app.mount("/", StaticFiles(directory=str(BASE_DIR / "static"), html=True), name="static")
