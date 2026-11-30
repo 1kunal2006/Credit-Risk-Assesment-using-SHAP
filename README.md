@@ -1,5 +1,9 @@
 # Credit Ledger — Explainable Credit-Risk Assessment
 
+## Live application
+
+Try the deployed application: [Open Credit Ledger](https://credit-risk-assesment-using-shap-okmk.onrender.com/)
+
 A browser-based credit-risk assessment demo backed by a FastAPI prediction API and a pre-trained machine-learning model. The interface collects applicant and loan details, then displays the model's estimated probability of default and the configured decision threshold.
 
 > **Important:** This is an educational decision-support demo, not a lending decision or a substitute for a regulated credit-underwriting process. Predictions can be biased or inaccurate and should not be used to make real credit decisions without appropriate validation, governance, and legal review.
